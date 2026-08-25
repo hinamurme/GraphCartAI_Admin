@@ -5,8 +5,8 @@
       "DOM",
       "ES2020"
     ],
-    "jsx": "preserve",
-    "moduleResolution": "Node",
+    "jsx": "react-jsx",
+    "moduleResolution": "bundler",
     "strict": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
