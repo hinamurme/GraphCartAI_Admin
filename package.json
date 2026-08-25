@@ -9,6 +9,7 @@
   },
   "dependencies": {
     "@tanstack/react-query": "^4.34.0",
+    "@vercel/analytics": "^2.0.1",
     "axios": "^1.4.0",
     "framer-motion": "^13.0.0",
     "lucide-react": "^1.28.0",
